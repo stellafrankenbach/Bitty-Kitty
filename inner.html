@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BittyKitty - Virtual Pet</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="window">
+        <header class="titlebar">
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="title">bittykitty.exe</span>
+        </header>
+
+        <section class="stage" aria-label="Your pet">
+            <div id="pet" class="happy" aria-hidden="true">
+                <div class="antenna"></div>
+                <div class="ear ear-left"></div>
+                <div class="ear ear-right"></div>
+                <div class="screen">
+                    <div class="eye eye-left"></div>
+                    <div class="eye eye-right"></div>
+                    <div class="mouth"></div>
+                    <div class="cheek cheek-left"></div>
+                    <div class="cheek cheek-right"></div>
+                </div>
+            </div>
+        </section>
+
+        <p id="message" class="message" role="status">Bittykitty is ready to play.</p>
+
+        <section class="stats" aria-label="Pet status">
+            <div class="stat">
+                <span id="label-fullness">Fullness</span>
+                <div id="bar-fullness" class="bar" role="progressbar"
+                     aria-labelledby="label-fullness" aria-valuemin="0" aria-valuemax="100" aria-valuenow="75">
+                    <div class="fill fill-fullness"></div>
+                </div>
+            </div>
+            <div class="stat">
+                <span id="label-energy">Energy</span>
+                <div id="bar-energy" class="bar" role="progressbar"
+                     aria-labelledby="label-energy" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70">
+                    <div class="fill fill-energy"></div>
+                </div>
+            </div>
+            <div class="stat">
+                <span id="label-mood">Mood</span>
+                <div id="bar-mood" class="bar" role="progressbar"
+                     aria-labelledby="label-mood" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70">
+                    <div class="fill fill-mood"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="actions" aria-label="Actions">
+            <button id="btn-feed" type="button">Feed</button>
+            <button id="btn-play" type="button">Play</button>
+            <button id="btn-sleep" type="button">Sleep</button>
+        </section>
+        <div class="name-row">
+            <label for="pet-name">Name</label>
+            <input id="pet-name" type="text" maxlength="12" value="Bittykitty" autocomplete="off">
+        </div>
+    </main>
+</body>
+</html>
